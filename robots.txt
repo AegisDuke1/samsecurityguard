@@ -1,0 +1,6 @@
+# SAM website
+User-agent: *
+Disallow: /
+# ^ Keep "Disallow: /" while this is a demo/proposal draft.
+# When the site goes live on the registered domain: change to "Allow: /" and add:
+# Sitemap: https://<registered-domain>/sitemap.xml

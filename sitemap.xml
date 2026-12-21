@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SAM website: relative paths. After the domain is registered, prepend https://<domain>/ to every <loc> and add the Sitemap line to robots.txt. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>index.html</loc></url>
+  <url><loc>about.html</loc></url>
+  <url><loc>academy.html</loc></url>
+  <url><loc>article.html</loc></url>
+  <url><loc>articles.html</loc></url>
+  <url><loc>careers.html</loc></url>
+  <url><loc>clients.html</loc></url>
+  <url><loc>contact.html</loc></url>
+  <url><loc>course.html</loc></url>
+  <url><loc>courses.html</loc></url>
+  <url><loc>events.html</loc></url>
+  <url><loc>service-cctv.html</loc></url>
+  <url><loc>service-consultant.html</loc></url>
+  <url><loc>service-event.html</loc></url>
+  <url><loc>service-investigation.html</loc></url>
+  <url><loc>service-site.html</loc></url>
+  <url><loc>service-transport.html</loc></url>
+  <url><loc>service-vip.html</loc></url>
+  <url><loc>services.html</loc></url>
+  <url><loc>sitemap.html</loc></url>
+</urlset>
